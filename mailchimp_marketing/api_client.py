@@ -31,7 +31,7 @@ class ApiClient(object):
         self.host = "https://server.api.mailchimp.com/3.0"
         self.default_headers = {
             'Content-Type': 'application/json',
-            'User-Agent': 'Swagger-Codegen/3.0.80/python'
+            'User-Agent': 'Swagger-Codegen/3.0.81/python'
         }
         self.set_config(config)
 
