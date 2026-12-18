@@ -6,7 +6,14 @@
 
 # Mailchimp Marketing — Python
 
-The official Python client library for the Mailchimp Marketing API
+> [!WARNING]
+> This library is no longer maintained and won't receive updates. Use the new Mailchimp Marketing SDK, `mailchimp-marketing-sdk`, instead. Its source is in [mailchimp/mailchimp-marketing-python-sdk](https://github.com/mailchimp/mailchimp-marketing-python-sdk).
+>
+> ```shell
+> pip install mailchimp-marketing-sdk
+> ```
+>
+> The new SDK has a different API from this library, so moving to it means updating your code. See its [README](https://github.com/mailchimp/mailchimp-marketing-python-sdk#readme) and the [package page](https://pypi.org/project/mailchimp-marketing-sdk/) for usage.
 
 ## Requirements.
 
